@@ -43,7 +43,7 @@ payload:
   - DOMAIN-SUFFIX,claude.com
   - DOMAIN-SUFFIX,anthropic.com
 
-  # --- xAI / Perplexity / 编程与效率 AI 工具 ---
+  # --- xAI / Perplexity / Meta AI / 编程与效率 AI 工具 ---
   - DOMAIN-SUFFIX,grok.com
   - DOMAIN-SUFFIX,grokusercontent.com
   - DOMAIN-SUFFIX,x.ai
@@ -61,6 +61,8 @@ payload:
   - DOMAIN-SUFFIX,miro.com
   - DOMAIN-SUFFIX,docker.com
   - DOMAIN-SUFFIX,docker.io
+  - DOMAIN-SUFFIX,muse.ai
+  - DOMAIN-SUFFIX,meta.ai
 
   # --- 自定义 IP / 网段示例（取消注释并填入真实 IP 即可生效） ---
   # - IP-CIDR,1.2.3.4/32,no-resolve
